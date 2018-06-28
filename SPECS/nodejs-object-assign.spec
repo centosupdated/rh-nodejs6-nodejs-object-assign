@@ -7,7 +7,7 @@
 
 Name:           %{?scl_prefix}nodejs-%{module_name}
 Version:    4.1.0
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:        ES6 Object.assign() ponyfill
 License:        MIT
 URL:            https://github.com/sindresorhus/object-assign
@@ -53,6 +53,9 @@ mocha
 %{nodejs_sitelib}/%{module_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 4.1.0-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Tue Sep 13 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 4.1.0-1
 - Updated with script
 
